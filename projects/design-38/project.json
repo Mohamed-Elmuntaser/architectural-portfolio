@@ -1,0 +1,104 @@
+{
+  "id": "design-38",
+  "number": 38,
+  "category": "design",
+  "title": "Residential Apartment Building – Wali Al-Ahd",
+  "title_ar": "عمارة شقق سكنية – حي ولي العهد",
+  "location": "Wali Al-Ahd District, Makkah, Saudi Arabia",
+  "area": "1,577.82 m² built-up (stated)",
+  "description": "A multi-storey residential apartment building in Wali Al-Ahd, Makkah, with a stated total built-up area of 1,577.82 m². The design organizes apartments around a compact central core containing one lift and two emergency stairs. The plans show a parking and service level, three apartments on the ground and typical residential floors, and a larger upper-annex apartment connected to a roof terrace. Patterned lattice screens and projecting window bays reinterpret Hejazi architectural references. Conflicting source figures for the parking-floor area are intentionally omitted pending verification.",
+  "description_ar": "عمارة شقق سكنية متعددة الأدوار في حي ولي العهد بمكة المكرمة، بإجمالي مسطحات بناء معلن يبلغ 1,577.82 م². تنتظم الشقق حول نواة حركة مركزية مدمجة تضم مصعداً واحداً وسلمين للطوارئ. وتوضح المخططات دوراً للمواقف والخدمات، وثلاث شقق في الدور الأرضي والأدوار السكنية المتكررة، إضافة إلى شقة أكبر في الملحق العلوي مرتبطة بسطح مفتوح. وتعيد الشاشات الهندسية والنوافذ البارزة صياغة مفردات العمارة الحجازية. وقد استُبعدت أرقام مساحة دور المواقف المتعارضة في المصدر إلى حين التحقق منها.",
+  "gallery": [
+    {
+      "src": "projects/design-38/images/s204_01.webp",
+      "slide": 204,
+      "caption_en": "Residential apartment-building visual highlighting the Makkah-inspired façade and building form.",
+      "caption_ar": "صورة للعمارة السكنية تبرز الواجهة المستلهمة من هوية مكة وتكوين المبنى."
+    },
+    {
+      "src": "projects/design-38/images/s206_01.webp",
+      "slide": 206,
+      "caption_en": "Architectural façade study showing the building composition, openings and street presence.",
+      "caption_ar": "دراسة للواجهة المعمارية توضح التكوين والفتحات وحضور المبنى على الشارع."
+    },
+    {
+      "src": "projects/design-38/images/s207_01.webp",
+      "slide": 207,
+      "caption_en": "Façade-detail study highlighting the projecting bays, screens and street-level treatment. View 1.",
+      "caption_ar": "دراسة لتفاصيل الواجهة تبرز النوافذ البارزة والشاشات ومعالجة مستوى الشارع. — الصورة 1."
+    },
+    {
+      "src": "projects/design-38/images/s207_02.webp",
+      "slide": 207,
+      "caption_en": "Façade-detail study highlighting the projecting bays, screens and street-level treatment. View 2.",
+      "caption_ar": "دراسة لتفاصيل الواجهة تبرز النوافذ البارزة والشاشات ومعالجة مستوى الشارع. — الصورة 2."
+    },
+    {
+      "src": "projects/design-38/images/s207_03.webp",
+      "slide": 207,
+      "caption_en": "Façade-detail study highlighting the projecting bays, screens and street-level treatment. View 3.",
+      "caption_ar": "دراسة لتفاصيل الواجهة تبرز النوافذ البارزة والشاشات ومعالجة مستوى الشارع. — الصورة 3."
+    },
+    {
+      "src": "projects/design-38/images/s208_01.webp",
+      "slide": 208,
+      "caption_en": "Parking and service-level plan showing vehicle access and support spaces. View 1.",
+      "caption_ar": "مخطط دور المواقف والخدمات موضحاً مداخل المركبات والفراغات المساندة. — الصورة 1."
+    },
+    {
+      "src": "projects/design-38/images/s208_02.webp",
+      "slide": 208,
+      "caption_en": "Parking and service-level plan showing vehicle access and support spaces. View 2.",
+      "caption_ar": "مخطط دور المواقف والخدمات موضحاً مداخل المركبات والفراغات المساندة. — الصورة 2."
+    },
+    {
+      "src": "projects/design-38/images/s209_01.webp",
+      "slide": 209,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation. View 1.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة. — الصورة 1."
+    },
+    {
+      "src": "projects/design-38/images/s209_02.webp",
+      "slide": 209,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation. View 2.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة. — الصورة 2."
+    },
+    {
+      "src": "projects/design-38/images/s210_01.webp",
+      "slide": 210,
+      "caption_en": "Typical-floor plan showing the repeated residential or functional layout. View 1.",
+      "caption_ar": "مخطط الدور المتكرر موضحاً التوزيع المعماري المتكرر للفراغات. — الصورة 1."
+    },
+    {
+      "src": "projects/design-38/images/s210_02.webp",
+      "slide": 210,
+      "caption_en": "Typical-floor plan showing the repeated residential or functional layout. View 2.",
+      "caption_ar": "مخطط الدور المتكرر موضحاً التوزيع المعماري المتكرر للفراغات. — الصورة 2."
+    },
+    {
+      "src": "projects/design-38/images/s211_01.webp",
+      "slide": 211,
+      "caption_en": "Upper-annex plan showing the upper-level accommodation and its relationship to the roof. View 1.",
+      "caption_ar": "مخطط الملحق العلوي موضحاً توزيع فراغاته وعلاقته بالسطح. — الصورة 1."
+    },
+    {
+      "src": "projects/design-38/images/s211_02.webp",
+      "slide": 211,
+      "caption_en": "Upper-annex plan showing the upper-level accommodation and its relationship to the roof. View 2.",
+      "caption_ar": "مخطط الملحق العلوي موضحاً توزيع فراغاته وعلاقته بالسطح. — الصورة 2."
+    },
+    {
+      "src": "projects/design-38/images/s212_01.webp",
+      "slide": 212,
+      "caption_en": "Residential apartment-building visual highlighting the Makkah-inspired façade and building form.",
+      "caption_ar": "صورة للعمارة السكنية تبرز الواجهة المستلهمة من هوية مكة وتكوين المبنى."
+    }
+  ],
+  "source_slides": [
+    202,
+    212
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 14
+}

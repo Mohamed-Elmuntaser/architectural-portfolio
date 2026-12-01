@@ -1,0 +1,32 @@
+{
+  "id": "design-31",
+  "number": 31,
+  "category": "design",
+  "title": "Residential Apartment Building",
+  "title_ar": "عمارة شقق سكنية",
+  "location": "Makkah",
+  "area": "540 m²",
+  "description": "A residential apartment-building design in Makkah, presented through architectural drawings and visual studies. The project is identified as an apartment building rather than a villa, with the portfolio material focusing on its residential architectural composition.",
+  "description_ar": "تصميم عمارة شقق سكنية في مكة المكرمة، موثق من خلال المخططات والدراسات البصرية. ويُعرض المشروع بوصفه مبنى سكنياً متعدد الوحدات وليس فيلا، مع التركيز على تكوينه المعماري وطابعه السكني.",
+  "gallery": [
+    {
+      "src": "projects/design-31/images/s155_01.webp",
+      "slide": 155,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 1.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 1."
+    },
+    {
+      "src": "projects/design-31/images/s155_02.webp",
+      "slide": 155,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 2.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    154,
+    155
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

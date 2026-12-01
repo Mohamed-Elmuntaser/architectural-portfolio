@@ -1,0 +1,50 @@
+{
+  "id": "design-15",
+  "number": 15,
+  "category": "design",
+  "title": "Residential Villa Complex",
+  "title_ar": "مجمع فلل سكنية",
+  "location": "Makkah – Ji’rana",
+  "area": "2,221.94 m²",
+  "description": "A five-villa residential complex on a 2,221.94 m² site, with a stated built-up area of 1,202.96 m². The detached arrangement gives each home its own sense of privacy. Ground floors accommodate family living and guest reception, while upper floors contain private bedrooms and family services. The façades reinterpret the architectural character of Makkah through contemporary massing and local design references.",
+  "description_ar": "مجمع سكني يضم خمس فلل مستقلة في جرانه بمكة، على أرض مساحتها 2,221.94 م² ومسطحات بناء معلنة تبلغ 1,202.96 م². يحقق توزيع الفلل استقلالية وخصوصية لكل وحدة؛ حيث تضم الأدوار الأرضية فراغات المعيشة واستقبال الضيوف، وتضم الأدوار العلوية غرف النوم والخدمات العائلية. وتعيد الواجهات صياغة الطابع المعماري المكي من خلال الكتل المعاصرة والعناصر المحلية.",
+  "gallery": [
+    {
+      "src": "projects/design-15/images/s101_01.webp",
+      "slide": 101,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-15/images/s103_01.webp",
+      "slide": 103,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-15/images/s104_01.webp",
+      "slide": 104,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-15/images/s105_01.webp",
+      "slide": 105,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-15/images/s106_01.webp",
+      "slide": 106,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    100,
+    106
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 5
+}

@@ -1,0 +1,32 @@
+{
+  "id": "design-19",
+  "number": 19,
+  "category": "design",
+  "title": "Traditional Residential Villa",
+  "title_ar": "فيلا سكنية بطابع تقليدي",
+  "location": "Jeddah",
+  "area": "600 m²",
+  "description": "A 600 m² residential villa developed with a traditional architectural character. The design draws on familiar residential proportions and a more expressive façade language, presenting a home that references established architectural forms.",
+  "description_ar": "فيلا سكنية في جدة على أرض مساحتها 600 م²، طُورت بطابع معماري تقليدي يستند إلى تناسبات سكنية مألوفة ومعالجة أكثر تعبيراً للواجهة، لتقديم منزل يستلهم الأشكال المعمارية المتعارف عليها.",
+  "gallery": [
+    {
+      "src": "projects/design-19/images/s114_01.webp",
+      "slide": 114,
+      "caption_en": "Exterior rendering of the traditional villa, showing its residential character and façade rhythm. View 1.",
+      "caption_ar": "منظور خارجي للفيلا التقليدية يوضح طابعها السكني وإيقاع الواجهة. — الصورة 1."
+    },
+    {
+      "src": "projects/design-19/images/s114_02.webp",
+      "slide": 114,
+      "caption_en": "Exterior rendering of the traditional villa, showing its residential character and façade rhythm. View 2.",
+      "caption_ar": "منظور خارجي للفيلا التقليدية يوضح طابعها السكني وإيقاع الواجهة. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    113,
+    114
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

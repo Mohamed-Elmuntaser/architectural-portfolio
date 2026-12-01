@@ -1,0 +1,44 @@
+{
+  "id": "design-13",
+  "number": 13,
+  "category": "design",
+  "title": "Residential Tourism Resort",
+  "title_ar": "منتجع سياحي سكني",
+  "location": "Riyadh – Riyadh–Al Kharj Road",
+  "area": "3,570,000 m²",
+  "description": "A large-scale resort proposal extending across 3,570,000 m², with a stated built-up area of 1,249,500 m². The masterplan includes 290 luxury villas in three architectural models, supported by retail, a heritage-inspired horse stable, fitness facilities, public parks and a pet zoo. Traditional architectural references are combined with contemporary visitor amenities to create a destination with a distinct regional character.",
+  "description_ar": "تصور لمنتجع سياحي سكني واسع النطاق على طريق الرياض–الخرج، بمساحة أرض تبلغ 3,570,000 م² ومسطحات بناء معلنة تبلغ 1,249,500 م². يضم المخطط العام 290 فيلا فاخرة بثلاثة نماذج معمارية، إلى جانب منطقة تجارية وإسطبل بطابع تراثي ومرافق لياقة وحدائق عامة ومنطقة للحيوانات الأليفة. يجمع التوجه التصميمي بين المرجعيات المعمارية التقليدية ومرافق الضيافة والترفيه الحديثة.",
+  "gallery": [
+    {
+      "src": "projects/design-13/images/s090_01.webp",
+      "slide": 90,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-13/images/s091_01.webp",
+      "slide": 91,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-13/images/s092_01.webp",
+      "slide": 92,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-13/images/s093_01.webp",
+      "slide": 93,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    88,
+    93
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}

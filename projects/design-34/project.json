@@ -1,0 +1,56 @@
+{
+  "id": "design-34",
+  "number": 34,
+  "category": "design",
+  "title": "Modern Chalet / Country Retreat",
+  "title_ar": "شاليه / استراحة ريفية عصرية",
+  "location": "Yanbu, Saudi Arabia",
+  "area": "850 m² site · 135 m² built-up",
+  "description": "A modern chalet set within an 850 m² site, with a stated built-up area of 135 m² and approximate dimensions of 13.50 × 10.00 m. Interlocking volumes and varied pitched roof forms give the building a relaxed rural character. Large glazed openings connect the living spaces to the garden, while timber cladding adds warmth. The plan balances a central living and reception area with an open kitchen and dining space, guest bathroom and three bedrooms, including a main suite. Curved paths and outdoor seating extend the living experience into the landscape.",
+  "description_ar": "شاليه / استراحة ريفية عصرية في ينبع، على أرض مساحتها 850 م² ومسطحات بناء تبلغ 135 م²، بأبعاد تقريبية 13.50 × 10.00 م. تتداخل الكتل المعمارية بأسقف مائلة متفاوتة الارتفاع لتمنح المبنى طابعاً ريفياً معاصراً. وتربط الواجهات الزجاجية الواسعة الفراغات الداخلية بالحديقة، فيما تضيف التكسية الخشبية دفئاً بصرياً. يوازن المخطط بين صالة معيشة واستقبال مركزية، ومنطقة طعام ومطبخ مفتوح وحمام ضيوف وثلاث غرف نوم، إحداها جناح رئيسي. وتكمل المسارات المنحنية والجلسات الخارجية العلاقة مع الموقع.",
+  "gallery": [
+    {
+      "src": "projects/design-34/images/s174_01.webp",
+      "slide": 174,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-34/images/s175_01.webp",
+      "slide": 175,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-34/images/s176_01.webp",
+      "slide": 176,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-34/images/s177_01.webp",
+      "slide": 177,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-34/images/s178_01.webp",
+      "slide": 178,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-34/images/s179_01.webp",
+      "slide": 179,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    173,
+    179
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 6
+}

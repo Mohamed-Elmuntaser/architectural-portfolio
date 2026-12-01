@@ -1,0 +1,62 @@
+{
+  "id": "design-40",
+  "number": 40,
+  "category": "design",
+  "title": "Catering Kitchen Facility",
+  "title_ar": "مبنى مطبخ إعاشة",
+  "location": "Makkah, Saudi Arabia",
+  "area": "",
+  "description": "A multi-level catering-kitchen facility documented through basement, ground-floor, repeated-floor and upper-annex plans, together with a section and architectural views. The design study focuses on organizing the operational sequence and support spaces within a vertically arranged facility, considering the relationship between preparation, service, storage and circulation. The project description is limited to functions visible in the supplied drawings; unverified areas and production capacities are not stated.",
+  "description_ar": "مبنى مخصص لمطبخ إعاشة متعدد المستويات، موثق بمخططات البيزمنت والدور الأرضي والأدوار المتكررة والملحق العلوي، إضافة إلى قطاع ومناظير معمارية. تركز الدراسة على تنظيم تسلسل التشغيل والفراغات المساندة داخل مبنى رأسي، مع مراعاة العلاقة بين مناطق التحضير والخدمة والتخزين ومسارات الحركة. وقد اقتصر الوصف على الوظائف التي تظهر في الرسومات المرفقة دون إضافة مساحات أو طاقات إنتاجية غير مؤكدة.",
+  "gallery": [
+    {
+      "src": "projects/design-40/images/s225_01.webp",
+      "slide": 225,
+      "caption_en": "Basement floor plan showing the service and operational layout.",
+      "caption_ar": "مخطط دور البيزمنت موضحاً توزيع الفراغات الخدمية والتشغيلية."
+    },
+    {
+      "src": "projects/design-40/images/s226_01.webp",
+      "slide": 226,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-40/images/s227_01.webp",
+      "slide": 227,
+      "caption_en": "Typical-floor plan showing the repeated residential or functional layout.",
+      "caption_ar": "مخطط الدور المتكرر موضحاً التوزيع المعماري المتكرر للفراغات."
+    },
+    {
+      "src": "projects/design-40/images/s228_01.webp",
+      "slide": 228,
+      "caption_en": "Upper-annex plan showing the upper-level accommodation and its relationship to the roof.",
+      "caption_ar": "مخطط الملحق العلوي موضحاً توزيع فراغاته وعلاقته بالسطح."
+    },
+    {
+      "src": "projects/design-40/images/s229_01.webp",
+      "slide": 229,
+      "caption_en": "Architectural section illustrating the vertical organization and building levels.",
+      "caption_ar": "قطاع معماري يوضح التنظيم الرأسي ومستويات المبنى."
+    },
+    {
+      "src": "projects/design-40/images/s230_01.webp",
+      "slide": 230,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-40/images/s231_01.webp",
+      "slide": 231,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    }
+  ],
+  "source_slides": [
+    223,
+    231
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 7
+}

@@ -1,0 +1,68 @@
+{
+  "id": "design-39",
+  "number": 39,
+  "category": "design",
+  "title": "Contemporary Residential Villa – Al Shamiyah Al Jadidah",
+  "title_ar": "فيلا سكنية عصرية – الشامية الجديدة",
+  "location": "Al Shamiyah Al Jadidah, Makkah, Saudi Arabia",
+  "area": "593.73 m² site · 830.63 m² built-up",
+  "description": "A contemporary residential villa in Al Shamiyah Al Jadidah, Makkah, on a 593.73 m² plot with a stated total built-up area of 830.63 m². The design comprises two main floors and an upper annex, with landscaped outdoor space and dedicated parking. Clean geometric volumes, warm neutral finishes, timber accents, patterned screens and vertical glazing shape the façade while balancing daylight with privacy. The floor plans organize guest reception, family living and private bedroom areas across the levels.",
+  "description_ar": "فيلا سكنية عصرية في حي الشامية الجديدة بمكة المكرمة، على أرض مساحتها 593.73 م² وبإجمالي مسطحات بناء معلن يبلغ 830.63 م². يتكون المشروع من دورين رئيسيين وملحق علوي، مع مساحات خارجية منسقة ومواقف مخصصة. وتعتمد الواجهة على كتل هندسية واضحة وألوان محايدة دافئة ولمسات خشبية ومشربيات هندسية وفتحات زجاجية رأسية، بما يوازن بين الإضاءة الطبيعية والخصوصية. وتوزع المخططات مناطق استقبال الضيوف والمعيشة العائلية وغرف النوم الخاصة على الأدوار.",
+  "gallery": [
+    {
+      "src": "projects/design-39/images/s215_01.webp",
+      "slide": 215,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-39/images/s216_01.webp",
+      "slide": 216,
+      "caption_en": "First-floor plan showing the spatial arrangement and access.",
+      "caption_ar": "مخطط الدور الأول موضحاً توزيع الفراغات ومداخل الوصول."
+    },
+    {
+      "src": "projects/design-39/images/s217_01.webp",
+      "slide": 217,
+      "caption_en": "Upper-annex plan showing the upper-level accommodation and its relationship to the roof.",
+      "caption_ar": "مخطط الملحق العلوي موضحاً توزيع فراغاته وعلاقته بالسطح."
+    },
+    {
+      "src": "projects/design-39/images/s218_01.webp",
+      "slide": 218,
+      "caption_en": "Architectural section illustrating the vertical organization and building levels.",
+      "caption_ar": "قطاع معماري يوضح التنظيم الرأسي ومستويات المبنى."
+    },
+    {
+      "src": "projects/design-39/images/s219_01.webp",
+      "slide": 219,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-39/images/s220_01.webp",
+      "slide": 220,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-39/images/s221_01.webp",
+      "slide": 221,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-39/images/s222_01.webp",
+      "slide": 222,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    }
+  ],
+  "source_slides": [
+    213,
+    222
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 8
+}

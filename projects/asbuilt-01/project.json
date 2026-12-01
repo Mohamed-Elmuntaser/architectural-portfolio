@@ -1,0 +1,42 @@
+{
+  "id": "asbuilt-01",
+  "number": "A1",
+  "category": "asbuilt",
+  "title": "As-Built Survey – Hotel",
+  "title_ar": "رفع معماري من واقع الطبيعة – فندق",
+  "location": "Riyadh, Saudi Arabia",
+  "description": "As-built architectural documentation of an existing hotel in Riyadh. The survey records the building’s principal functional components, including the reception and lobby, parking, commercial centre and office areas. The work establishes a documented reference of the existing arrangement for design coordination and future project decisions.",
+  "description_ar": "أعمال رفع معماري من واقع الطبيعة لفندق قائم في الرياض، شملت توثيق المكونات الوظيفية الرئيسية للمبنى، ومنها الاستقبال والردهة ومواقف السيارات والمركز التجاري والمكاتب. يوفر الرفع مرجعاً موثقاً للتوزيع القائم يمكن الاستفادة منه في التنسيق التصميمي واتخاذ القرارات التطويرية اللاحقة.",
+  "gallery": [
+    {
+      "src": "projects/asbuilt-01/images/s251_01.webp",
+      "slide": 251,
+      "caption_en": "As-built survey photograph documenting the existing hotel façade and site condition.",
+      "caption_ar": "صورة توثيقية ضمن أعمال الرفع المعماري توضح الواجهة القائمة وحالة الموقع."
+    },
+    {
+      "src": "projects/asbuilt-01/images/s251_02.webp",
+      "slide": 251,
+      "caption_en": "As-built survey photograph documenting the existing hotel façade and site condition.",
+      "caption_ar": "صورة توثيقية ضمن أعمال الرفع المعماري توضح الواجهة القائمة وحالة الموقع."
+    },
+    {
+      "src": "projects/asbuilt-01/images/s252_01.webp",
+      "slide": 252,
+      "caption_en": "As-built survey photograph documenting the existing hotel façade and site condition.",
+      "caption_ar": "صورة توثيقية ضمن أعمال الرفع المعماري توضح الواجهة القائمة وحالة الموقع."
+    },
+    {
+      "src": "projects/asbuilt-01/images/s252_02.webp",
+      "slide": 252,
+      "caption_en": "As-built survey photograph documenting the existing hotel façade and site condition.",
+      "caption_ar": "صورة توثيقية ضمن أعمال الرفع المعماري توضح الواجهة القائمة وحالة الموقع."
+    }
+  ],
+  "source_slides": [
+    251,
+    252
+  ],
+  "status": "Existing building documentation",
+  "gallery_count": 4
+}

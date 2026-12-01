@@ -1,0 +1,32 @@
+{
+  "id": "design-21",
+  "number": 21,
+  "category": "design",
+  "title": "Classic Residential Villa",
+  "title_ar": "فيلا سكنية بطراز كلاسيكي",
+  "location": "Makkah",
+  "area": "600 m²",
+  "description": "A 600 m² villa design in a classical style. The architectural study emphasizes balanced proportions and a formal residential façade, translating classical references into a clear and composed building form.",
+  "description_ar": "تصميم فيلا سكنية في مكة على أرض مساحتها 600 م² بطراز كلاسيكي. تركز المعالجة على التناسبات المتوازنة والواجهة السكنية ذات التكوين الرسمي، مع تقديم المرجعيات الكلاسيكية ضمن كتلة معمارية واضحة.",
+  "gallery": [
+    {
+      "src": "projects/design-21/images/s118_01.webp",
+      "slide": 118,
+      "caption_en": "Exterior rendering of the classical villa, emphasizing its formal proportions and façade composition. View 1.",
+      "caption_ar": "منظور خارجي للفيلا الكلاسيكية يبرز التناسبات الرسمية وتكوين الواجهة. — الصورة 1."
+    },
+    {
+      "src": "projects/design-21/images/s118_02.webp",
+      "slide": 118,
+      "caption_en": "Exterior rendering of the classical villa, emphasizing its formal proportions and façade composition. View 2.",
+      "caption_ar": "منظور خارجي للفيلا الكلاسيكية يبرز التناسبات الرسمية وتكوين الواجهة. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    117,
+    118
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

@@ -1,0 +1,44 @@
+{
+  "id": "design-09",
+  "number": 9,
+  "category": "design",
+  "title": "Mixed-Use Commercial & Residential Building",
+  "title_ar": "مبنى تجاري وسكني متعدد الاستخدامات",
+  "location": "Jeddah",
+  "area": "1,603.90 m²",
+  "description": "A mixed-use development on a 1,603.90 m² site, with sixteen retail shops and a storage facility at ground level, and three residential units on the first floor. The layout places active commercial uses at street level and quieter residential accommodation above. Classical façade proportions provide a unified architectural character for the two functions.",
+  "description_ar": "مبنى تجاري وسكني متعدد الاستخدامات على أرض مساحتها 1,603.90 م²، يضم ستة عشر محلاً تجارياً ومستودعاً في الدور الأرضي، وثلاث وحدات سكنية في الدور الأول. يضع التخطيط الأنشطة التجارية النشطة في مستوى الشارع، مع تخصيص المستوى العلوي للسكن الأكثر هدوءاً، وتربط الواجهة الكلاسيكية بين الوظيفتين ضمن طابع معماري موحد.",
+  "gallery": [
+    {
+      "src": "projects/design-09/images/s065_01.webp",
+      "slide": 65,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-09/images/s066_01.webp",
+      "slide": 66,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-09/images/s067_01.webp",
+      "slide": 67,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-09/images/s068_01.webp",
+      "slide": 68,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    63,
+    68
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}

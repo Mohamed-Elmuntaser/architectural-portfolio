@@ -1,0 +1,50 @@
+{
+  "id": "design-10",
+  "number": 10,
+  "category": "design",
+  "title": "Four-Storey Commercial Building",
+  "title_ar": "مبنى تجاري من أربعة أدوار",
+  "location": "Riyadh, Saudi Arabia",
+  "area": "1,000 m²",
+  "description": "A four-storey commercial building on a 1,000 m² project area. The ground floor accommodates three retail units, while a café occupies the third floor and a restaurant is located on the fourth. This vertical arrangement brings retail and hospitality uses together in one compact development. Glass elements and integrated greenery contribute to a contemporary street presence.",
+  "description_ar": "مبنى تجاري من أربعة أدوار بمساحة مشروع تبلغ 1,000 م² في الرياض. يضم الدور الأرضي ثلاثة محلات تجارية، بينما خُصص الدور الثالث للمقهى والرابع للمطعم. يجمع التوزيع الرأسي بين أنشطة البيع والضيافة ضمن مبنى واحد، وتدعم العناصر الزجاجية والزراعة المدمجة حضور الواجهة بطابع معاصر.",
+  "gallery": [
+    {
+      "src": "projects/design-10/images/s071_01.webp",
+      "slide": 71,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-10/images/s072_01.webp",
+      "slide": 72,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-10/images/s073_01.webp",
+      "slide": 73,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-10/images/s074_01.webp",
+      "slide": 74,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-10/images/s075_01.webp",
+      "slide": 75,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    69,
+    75
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 5
+}

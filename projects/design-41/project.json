@@ -1,0 +1,80 @@
+{
+  "id": "design-41",
+  "number": 41,
+  "category": "design",
+  "title": "SIP SPOT Cloud Café – Design",
+  "title_ar": "تصميم كوفي سحابي – SIP SPOT",
+  "location": "Al-Nawariyah, Makkah, Saudi Arabia",
+  "area": "34 m²",
+  "description": "An architectural design for a 34 m² cloud café in Al-Nawariyah, Makkah. The compact plan separates the order and collection window from the preparation kitchen and storage to support an efficient service sequence. A curved canopy gives the frontage a recognizable silhouette, while warm earth tones, timber-like finishes, integrated lighting and the SIP SPOT identity create a welcoming visual character. The design material includes plans, façade studies and interior and exterior views; related site execution is documented separately.",
+  "description_ar": "تصميم كوفي سحابي بمساحة 34 م² في حي النوارية بمكة المكرمة. يفصل المخطط المدمج بين نافذة الطلب والاستلام والمطبخ التحضيري وغرفة التخزين لضمان انسيابية الخدمة. وتمنح المظلة المنحنية الواجهة شكلاً مميزاً، فيما تضيف الألوان الترابية والخامات الشبيهة بالخشب والإضاءة المدمجة وهوية SIP SPOT طابعاً ترحيبياً. وتشمل المادة التصميمية المخططات ودراسات الواجهة والمناظير الداخلية والخارجية، بينما توثق أعمال التنفيذ المرتبطة بالمشروع بصورة مستقلة.",
+  "gallery": [
+    {
+      "src": "projects/design-41/images/s234_01.webp",
+      "slide": 234,
+      "caption_en": "SIP SPOT café design visual showing the compact service concept and architectural identity. View 1.",
+      "caption_ar": "صورة من تصميم كوفي SIP SPOT توضح فكرة الخدمة المدمجة والهوية المعمارية. — الصورة 1."
+    },
+    {
+      "src": "projects/design-41/images/s234_02.webp",
+      "slide": 234,
+      "caption_en": "SIP SPOT café design visual showing the compact service concept and architectural identity. View 2.",
+      "caption_ar": "صورة من تصميم كوفي SIP SPOT توضح فكرة الخدمة المدمجة والهوية المعمارية. — الصورة 2."
+    },
+    {
+      "src": "projects/design-41/images/s235_01.webp",
+      "slide": 235,
+      "caption_en": "Architectural floor plan showing the functional layout and spatial relationships.",
+      "caption_ar": "مخطط معماري يوضح التوزيع الوظيفي والعلاقات بين الفراغات."
+    },
+    {
+      "src": "projects/design-41/images/s236_01.webp",
+      "slide": 236,
+      "caption_en": "Architectural floor plan showing the functional layout and spatial relationships.",
+      "caption_ar": "مخطط معماري يوضح التوزيع الوظيفي والعلاقات بين الفراغات."
+    },
+    {
+      "src": "projects/design-41/images/s237_01.webp",
+      "slide": 237,
+      "caption_en": "Materials and finishes study presenting the proposed palette and surface treatment.",
+      "caption_ar": "دراسة المواد والتشطيبات موضحةً لوحة الخامات والألوان والمعالجات السطحية."
+    },
+    {
+      "src": "projects/design-41/images/s238_01.webp",
+      "slide": 238,
+      "caption_en": "Architectural façade study showing the building composition, openings and street presence.",
+      "caption_ar": "دراسة للواجهة المعمارية توضح التكوين والفتحات وحضور المبنى على الشارع."
+    },
+    {
+      "src": "projects/design-41/images/s239_01.webp",
+      "slide": 239,
+      "caption_en": "Interior perspective highlighting the spatial composition, finishes and lighting. View 1.",
+      "caption_ar": "منظور داخلي يبرز التكوين الفراغي والتشطيبات والإضاءة. — الصورة 1."
+    },
+    {
+      "src": "projects/design-41/images/s239_02.webp",
+      "slide": 239,
+      "caption_en": "Interior perspective highlighting the spatial composition, finishes and lighting. View 2.",
+      "caption_ar": "منظور داخلي يبرز التكوين الفراغي والتشطيبات والإضاءة. — الصورة 2."
+    },
+    {
+      "src": "projects/design-41/images/s240_01.webp",
+      "slide": 240,
+      "caption_en": "Architectural façade study showing the building composition, openings and street presence. View 1.",
+      "caption_ar": "دراسة للواجهة المعمارية توضح التكوين والفتحات وحضور المبنى على الشارع. — الصورة 1."
+    },
+    {
+      "src": "projects/design-41/images/s240_02.webp",
+      "slide": 240,
+      "caption_en": "Architectural façade study showing the building composition, openings and street presence. View 2.",
+      "caption_ar": "دراسة للواجهة المعمارية توضح التكوين والفتحات وحضور المبنى على الشارع. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    232,
+    240
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 10
+}

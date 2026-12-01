@@ -1,0 +1,44 @@
+{
+  "id": "design-12",
+  "number": 12,
+  "category": "design",
+  "title": "Commercial Building",
+  "title_ar": "مبنى تجاري",
+  "location": "Makkah",
+  "area": "925.00 m²",
+  "description": "A two-level commercial building with a stated project area of 925 m² and built-up area of 362 m². The source brief describes seven commercial units on each level, with independent storage provisions. The plans organize the shops around a ground-floor and mezzanine arrangement, while the façade interprets Makkah’s local architectural identity through a contemporary commercial expression.",
+  "description_ar": "مبنى تجاري من مستويين، بمساحة مشروع معلنة تبلغ 925 م² ومسطحات بناء تبلغ 362 م². يوضح وصف المشروع وجود سبع وحدات تجارية في كل مستوى مع مساحات تخزين مستقلة. وتنظم المخططات المحلات ضمن توزيع للدور الأرضي والميزانين، بينما تعيد الواجهة تقديم ملامح الهوية المعمارية المحلية لمكة بصياغة تجارية معاصرة.",
+  "gallery": [
+    {
+      "src": "projects/design-12/images/s084_01.webp",
+      "slide": 84,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-12/images/s085_01.webp",
+      "slide": 85,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-12/images/s086_01.webp",
+      "slide": 86,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-12/images/s087_01.webp",
+      "slide": 87,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    82,
+    87
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}

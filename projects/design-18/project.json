@@ -1,0 +1,32 @@
+{
+  "id": "design-18",
+  "number": 18,
+  "category": "design",
+  "title": "Modern Residential Villa",
+  "title_ar": "فيلا سكنية عصرية",
+  "location": "Jeddah",
+  "area": "300 m²",
+  "description": "A modern villa design on a 300 m² site. The project explores a compact residential scale, using contemporary massing and a clear façade composition to establish a practical and visually coherent home.",
+  "description_ar": "تصميم فيلا سكنية حديثة في جدة على أرض مساحتها 300 م². يتعامل المشروع مع مقياس سكني مدمج من خلال كتل معاصرة وتكوين واجهة واضح، بهدف تقديم منزل عملي ومتوازن بصرياً.",
+  "gallery": [
+    {
+      "src": "projects/design-18/images/s112_01.webp",
+      "slide": 112,
+      "caption_en": "Exterior rendering of the modern villa, highlighting its compact form and façade composition. View 1.",
+      "caption_ar": "منظور خارجي للفيلا الحديثة يبرز التكوين المدمج ومعالجة الواجهة. — الصورة 1."
+    },
+    {
+      "src": "projects/design-18/images/s112_02.webp",
+      "slide": 112,
+      "caption_en": "Exterior rendering of the modern villa, highlighting its compact form and façade composition. View 2.",
+      "caption_ar": "منظور خارجي للفيلا الحديثة يبرز التكوين المدمج ومعالجة الواجهة. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    111,
+    112
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

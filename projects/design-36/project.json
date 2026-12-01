@@ -1,0 +1,50 @@
+{
+  "id": "design-36",
+  "number": 36,
+  "category": "design",
+  "title": "The Sustainable Haven for Social Integration",
+  "title_ar": "الملاذ المستدام للاندماج الاجتماعي",
+  "location": "Omdurman, Sudan",
+  "area": "1,000,000 m²",
+  "description": "A graduation project proposing a 1,000,000 m² sustainable urban community in Omdurman, Sudan, designed to support shelter, rehabilitation and social integration. The masterplan combines residential neighbourhoods with schools, vocational workshops, dining facilities, recreation areas, sports fields, an administrative centre and a mosque. Green corridors and shaded outdoor spaces organize movement and encourage social interaction, while passive cooling, daylight and climate-responsive design address the semi-arid environment.",
+  "description_ar": "مشروع تخرج يقترح مجتمعاً عمرانياً مستداماً على مساحة 1,000,000 م² في أم درمان بالسودان، بهدف توفير بيئة للإيواء والتأهيل والاندماج الاجتماعي. يجمع المخطط العام بين الأحياء السكنية والمدارس وورش التدريب المهني ومرافق الطعام والترفيه والملاعب الرياضية والمركز الإداري والمسجد. وتنظم الممرات الخضراء والفراغات المظللة الحركة وتشجع التفاعل الاجتماعي، فيما تراعي استراتيجيات التبريد السلبي والإضاءة الطبيعية والعمارة المستجيبة للمناخ البيئة شبه الجافة.",
+  "gallery": [
+    {
+      "src": "projects/design-36/images/s187_01.webp",
+      "slide": 187,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-36/images/s188_01.webp",
+      "slide": 188,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-36/images/s189_01.webp",
+      "slide": 189,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 1.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 1."
+    },
+    {
+      "src": "projects/design-36/images/s189_02.webp",
+      "slide": 189,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 2.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 2."
+    },
+    {
+      "src": "projects/design-36/images/s190_01.webp",
+      "slide": 190,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    186,
+    191
+  ],
+  "status": "Graduation project",
+  "notes": "",
+  "gallery_count": 5
+}

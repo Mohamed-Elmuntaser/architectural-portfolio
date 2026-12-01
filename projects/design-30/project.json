@@ -1,0 +1,32 @@
+{
+  "id": "design-30",
+  "number": 30,
+  "category": "design",
+  "title": "Mixed-Use Residential & Commercial Building",
+  "title_ar": "مبنى سكني وتجاري متعدد الاستخدامات",
+  "location": "Makkah",
+  "area": "460 m²",
+  "description": "A mixed-use residential and commercial building in Makkah. The project is presented as a combined-use development, bringing commercial activity and residential accommodation together within one architectural composition. The available source material does not provide a verified breakdown of unit numbers or floor-by-floor areas, so these have intentionally been left unspecified.",
+  "description_ar": "مبنى سكني وتجاري متعدد الاستخدامات في مكة المكرمة، يجمع بين النشاط التجاري والوحدات السكنية ضمن تكوين معماري واحد. ونظراً لعدم توفر بيان موثق في المادة المعتمدة يحدد أعداد الوحدات أو توزيعها التفصيلي على الأدوار، لم تتم إضافة أرقام أو تفاصيل غير مؤكدة.",
+  "gallery": [
+    {
+      "src": "projects/design-30/images/s153_01.webp",
+      "slide": 153,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 1.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 1."
+    },
+    {
+      "src": "projects/design-30/images/s153_02.webp",
+      "slide": 153,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 2.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    152,
+    153
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

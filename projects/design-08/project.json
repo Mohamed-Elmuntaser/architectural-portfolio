@@ -1,0 +1,44 @@
+{
+  "id": "design-08",
+  "number": 8,
+  "category": "design",
+  "title": "Commercial Building",
+  "title_ar": "مبنى تجاري",
+  "location": "Jeddah",
+  "area": "625 m²",
+  "description": "A commercial building on a 625 m² site, with four independent retail units at ground level and four corresponding mezzanine spaces. The arrangement increases usable commercial area while keeping each unit functionally distinct. A classical façade language, balanced proportions and a clear street-facing composition give the project a refined commercial identity.",
+  "description_ar": "مبنى تجاري على أرض مساحتها 625 م²، يضم أربع وحدات مستقلة في الدور الأرضي وأربع مساحات ميزانين مرتبطة بها. يتيح هذا التوزيع زيادة المساحة القابلة للاستخدام مع الحفاظ على استقلالية كل وحدة. وتعتمد الواجهة طابعاً كلاسيكياً بنسب متوازنة وتكوين واضح يمنح المشروع هوية تجارية أنيقة.",
+  "gallery": [
+    {
+      "src": "projects/design-08/images/s059_01.webp",
+      "slide": 59,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-08/images/s060_01.webp",
+      "slide": 60,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-08/images/s061_01.webp",
+      "slide": 61,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-08/images/s062_01.webp",
+      "slide": 62,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    57,
+    62
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}

@@ -1,0 +1,86 @@
+{
+  "id": "design-37",
+  "number": 37,
+  "category": "design",
+  "title": "OOMCO Fuel Station – Proposed Redesign",
+  "title_ar": "محطة وقود أومكو – مقترح إعادة تصميم",
+  "location": "Al-Sharaie Al-Khadra, Makkah, Saudi Arabia",
+  "area": "",
+  "description": "A conceptual architectural redesign for an existing OOMCO fuel station in Al-Sharaie Al-Khadra, Makkah. The scope covers the fuel canopy, station-building façades, commercial unit, signage and site presentation, supported by floor plans and three-dimensional views. The proposal seeks to strengthen the station’s visual identity and relate its street-facing elements to Makkah’s geographic and urban character. This is a proposed modification to an existing facility, not a new-build station.",
+  "description_ar": "مقترح تصميم معماري لتطوير محطة وقود أومكو القائمة في حي الشرائع الخضراء بمكة المكرمة. يشمل نطاق العمل مظلة الوقود وواجهات مباني المحطة والوحدة التجارية واللوحات ومعالجة الموقع، مع مخططات ومناظير ثلاثية الأبعاد. يهدف المقترح إلى تعزيز الهوية البصرية للمحطة وربط عناصرها المطلة على الشارع بالطابع الجغرافي والعمراني لمكة. وهو تعديل تصميمي لمرفق قائم، وليس إنشاء محطة جديدة.",
+  "gallery": [
+    {
+      "src": "projects/design-37/images/s193_01.webp",
+      "slide": 193,
+      "caption_en": "Project overview visual introducing the architectural proposal and its context.",
+      "caption_ar": "صورة تعريفية بالمشروع توضح المقترح المعماري وسياقه العام."
+    },
+    {
+      "src": "projects/design-37/images/s195_01.webp",
+      "slide": 195,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-37/images/s196_01.webp",
+      "slide": 196,
+      "caption_en": "First-floor plan showing the spatial arrangement and access.",
+      "caption_ar": "مخطط الدور الأول موضحاً توزيع الفراغات ومداخل الوصول."
+    },
+    {
+      "src": "projects/design-37/images/s197_01.webp",
+      "slide": 197,
+      "caption_en": "Proposed fuel-station design view showing the existing facility’s updated architectural treatment.",
+      "caption_ar": "منظور للتصميم المقترح لمحطة الوقود يوضح المعالجة المعمارية المطورة للمرفق القائم."
+    },
+    {
+      "src": "projects/design-37/images/s198_01.webp",
+      "slide": 198,
+      "caption_en": "Pump islands and vertical identity element.",
+      "caption_ar": "جزر مضخات الوقود والعنصر الرأسي الحامل للهوية البصرية."
+    },
+    {
+      "src": "projects/design-37/images/s198_02.webp",
+      "slide": 198,
+      "caption_en": "Forecourt layout and vehicle circulation.",
+      "caption_ar": "ساحة التموين وتنظيم حركة المركبات."
+    },
+    {
+      "src": "projects/design-37/images/s199_01.webp",
+      "slide": 199,
+      "caption_en": "Commercial unit and its signage.",
+      "caption_ar": "الوحدة التجارية واللوحات التعريفية الخاصة بها."
+    },
+    {
+      "src": "projects/design-37/images/s199_02.webp",
+      "slide": 199,
+      "caption_en": "Overall station view at dusk.",
+      "caption_ar": "منظور عام للمحطة في أجواء المساء."
+    },
+    {
+      "src": "projects/design-37/images/s200_01.webp",
+      "slide": 200,
+      "caption_en": "Architectural façade study showing the building composition, openings and street presence.",
+      "caption_ar": "دراسة للواجهة المعمارية توضح التكوين والفتحات وحضور المبنى على الشارع."
+    },
+    {
+      "src": "projects/design-37/images/s201_01.webp",
+      "slide": 201,
+      "caption_en": "Fuel canopy and ground-level circulation.",
+      "caption_ar": "مظلة الوقود وحركة المركبات على مستوى الموقع."
+    },
+    {
+      "src": "projects/design-37/images/s201_02.webp",
+      "slide": 201,
+      "caption_en": "Fuel canopy in its night-time presentation.",
+      "caption_ar": "مظلة الوقود في التصور الليلي."
+    }
+  ],
+  "source_slides": [
+    192,
+    201
+  ],
+  "status": "Conceptual redesign proposal for an existing facility",
+  "notes": "",
+  "gallery_count": 11
+}

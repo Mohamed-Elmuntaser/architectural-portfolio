@@ -1,0 +1,56 @@
+{
+  "id": "design-42",
+  "number": 42,
+  "category": "design",
+  "title": "Mixed-Use Commercial & Residential Building",
+  "title_ar": "مبنى تجاري وسكني متعدد الاستخدامات",
+  "location": "Wali Al-Ahd 1, Makkah, Saudi Arabia",
+  "area": "600 m²",
+  "description": "A 600 m² mixed-use building in Wali Al-Ahd 1, Makkah, combining two retail shops with five residential apartments. The ground floor accommodates the shops and two apartments, while the first floor contains three further apartments, with a rooftop level completing the composition. The façade interprets Makkah’s geographic identity through a contemporary architectural language, balancing commercial visibility, residential privacy and a coherent overall form.",
+  "description_ar": "مبنى تجاري وسكني متعدد الاستخدامات في مخطط ولي العهد 1 بمكة المكرمة، على مساحة مشروع تبلغ 600 م²، ويضم محلين تجاريين وخمس شقق سكنية. يحتوي الدور الأرضي على المحلين وشقتين، بينما يضم الدور الأول ثلاث شقق إضافية، مع مستوى للسطح يكمل التكوين المعماري. وتستلهم الواجهة الهوية الجغرافية لمكة ضمن لغة معاصرة توازن بين وضوح النشاط التجاري وخصوصية السكن وترابط الشكل العام.",
+  "gallery": [
+    {
+      "src": "projects/design-42/images/s243_01.webp",
+      "slide": 243,
+      "caption_en": "Ground-floor plan showing the two retail units and residential access.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً المحلين التجاريين ومدخل الوحدات السكنية."
+    },
+    {
+      "src": "projects/design-42/images/s244_01.webp",
+      "slide": 244,
+      "caption_en": "First-floor plan showing the arrangement of the residential apartments.",
+      "caption_ar": "مخطط الدور الأول موضحاً توزيع الشقق السكنية."
+    },
+    {
+      "src": "projects/design-42/images/s245_01.webp",
+      "slide": 245,
+      "caption_en": "Exterior architectural rendering showing the mixed-use building façade and street frontage.",
+      "caption_ar": "منظور خارجي يوضح واجهة المبنى متعدد الاستخدامات وارتباطها بالشارع."
+    },
+    {
+      "src": "projects/design-42/images/s246_01.webp",
+      "slide": 246,
+      "caption_en": "Exterior architectural rendering showing the mixed-use building façade and street frontage.",
+      "caption_ar": "منظور خارجي يوضح واجهة المبنى متعدد الاستخدامات وارتباطها بالشارع."
+    },
+    {
+      "src": "projects/design-42/images/s247_01.webp",
+      "slide": 247,
+      "caption_en": "Exterior architectural rendering showing the mixed-use building façade and street frontage.",
+      "caption_ar": "منظور خارجي يوضح واجهة المبنى متعدد الاستخدامات وارتباطها بالشارع."
+    },
+    {
+      "src": "projects/design-42/images/s248_01.webp",
+      "slide": 248,
+      "caption_en": "Exterior architectural rendering showing the mixed-use building façade and street frontage.",
+      "caption_ar": "منظور خارجي يوضح واجهة المبنى متعدد الاستخدامات وارتباطها بالشارع."
+    }
+  ],
+  "source_slides": [
+    241,
+    248
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 6
+}

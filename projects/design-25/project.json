@@ -1,0 +1,98 @@
+{
+  "id": "design-25",
+  "number": 25,
+  "category": "design",
+  "title": "Residential Villa",
+  "title_ar": "فيلا سكنية",
+  "location": "Jeddah",
+  "area": "",
+  "description": "A residential villa design presented through exterior visual studies. The source portfolio identifies the project as a villa in Jeddah; detailed site area and accommodation data are not stated in the available project brief, so the description focuses on the architectural proposal shown.",
+  "description_ar": "تصميم فيلا سكنية في جدة، معروض من خلال الدراسات والمناظير الخارجية. يحدد ملف الأعمال نوع المشروع وموقعه، بينما لا يتضمن الوصف المتاح بيانات تفصيلية مؤكدة عن مساحة الأرض أو مكونات البرنامج الداخلي؛ لذلك يقتصر العرض على التصور المعماري الظاهر في اللوحات.",
+  "gallery": [
+    {
+      "src": "projects/design-25/images/s126_01.webp",
+      "slide": 126,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s127_01.webp",
+      "slide": 127,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s128_01.webp",
+      "slide": 128,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s129_01.webp",
+      "slide": 129,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s130_01.webp",
+      "slide": 130,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s131_01.webp",
+      "slide": 131,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s132_01.webp",
+      "slide": 132,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s133_01.webp",
+      "slide": 133,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s134_01.webp",
+      "slide": 134,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s135_01.webp",
+      "slide": 135,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s136_01.webp",
+      "slide": 136,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s137_01.webp",
+      "slide": 137,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    },
+    {
+      "src": "projects/design-25/images/s138_01.webp",
+      "slide": 138,
+      "caption_en": "Exterior architectural view of the residential villa, illustrating the proposed massing and façade treatment.",
+      "caption_ar": "منظور معماري خارجي للفيلا السكنية يوضح الكتلة المقترحة ومعالجة الواجهة."
+    }
+  ],
+  "source_slides": [
+    125,
+    138
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 13
+}

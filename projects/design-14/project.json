@@ -1,0 +1,44 @@
+{
+  "id": "design-14",
+  "number": 14,
+  "category": "design",
+  "title": "Residential Villa Complex",
+  "title_ar": "مجمع فلل سكنية",
+  "location": "Makkah – Ji’rana",
+  "area": "3,122.94 m²",
+  "description": "A residential complex on a 3,122.94 m² site, with a stated built-up area of 1,844.93 m², comprising nine detached villas. Each villa is planned to maintain household privacy, with living and guest-reception spaces on the ground floor and bedrooms and family services on the first floor. The architectural expression draws on Makkah’s local identity through contemporary interpretations of regional façade elements.",
+  "description_ar": "مجمع سكني في جرانه بمكة على أرض مساحتها 3,122.94 م² ومسطحات بناء معلنة تبلغ 1,844.93 م²، ويتكون من تسع فلل مستقلة. يراعي تصميم كل فيلا خصوصية الأسرة؛ إذ يضم الدور الأرضي مناطق المعيشة واستقبال الضيوف، بينما خُصص الدور الأول لغرف النوم والخدمات العائلية. وتستلهم الواجهات عناصر من الهوية المحلية لمكة ضمن معالجة معاصرة.",
+  "gallery": [
+    {
+      "src": "projects/design-14/images/s096_01.webp",
+      "slide": 96,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-14/images/s097_01.webp",
+      "slide": 97,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-14/images/s098_01.webp",
+      "slide": 98,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-14/images/s099_01.webp",
+      "slide": 99,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    94,
+    99
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}

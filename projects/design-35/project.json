@@ -1,0 +1,50 @@
+{
+  "id": "design-35",
+  "number": 35,
+  "category": "design",
+  "title": "Sabaloka Falls Tourist Resort – Concept Proposal",
+  "title_ar": "منتجع شلالات السبلوقة السياحي – تصور مقترح",
+  "location": "Sabaloka Falls, Sudan",
+  "area": "75,000 m²",
+  "description": "A proposed 75,000 m² tourism destination set within the natural landscape of Sabaloka Falls. The concept is based on ecological integration, using flowing forms that respond to the Nile and surrounding rocky terrain, alongside planted façades intended to support shade and thermal comfort. The proposed resort includes a main hotel, private chalets, sports and leisure facilities, a waterfront yacht and boat club, restaurants and a glamping area. The project is presented as a design proposal, not a completed development.",
+  "description_ar": "تصور مقترح لوجهة سياحية على مساحة 75,000 م² في البيئة الطبيعية لشلالات السبلوقة بالسودان. تقوم الفكرة على التكامل البيئي، من خلال خطوط انسيابية تستجيب لمسار النيل وتضاريس الجبال المحيطة، مع واجهات مزروعة تسهم في توفير الظل وتحسين الراحة الحرارية. ويشمل البرنامج المقترح فندقاً رئيسياً وشاليهات خاصة ومرافق رياضية وترفيهية ونادياً لليخوت والقوارب ومطاعم ومنطقة للتخييم الفاخر. ويُعرض المشروع بوصفه مقترحاً تصميمياً وليس مشروعاً منفذاً.",
+  "gallery": [
+    {
+      "src": "projects/design-35/images/s181_01.webp",
+      "slide": 181,
+      "caption_en": "Project overview visual introducing the architectural proposal and its context.",
+      "caption_ar": "صورة تعريفية بالمشروع توضح المقترح المعماري وسياقه العام."
+    },
+    {
+      "src": "projects/design-35/images/s182_01.webp",
+      "slide": 182,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-35/images/s183_01.webp",
+      "slide": 183,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-35/images/s184_01.webp",
+      "slide": 184,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-35/images/s185_01.webp",
+      "slide": 185,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    180,
+    185
+  ],
+  "status": "Concept proposal",
+  "notes": "",
+  "gallery_count": 5
+}

@@ -1,0 +1,32 @@
+{
+  "id": "design-28",
+  "number": 28,
+  "category": "design",
+  "title": "Modern Residential Villa",
+  "title_ar": "فيلا سكنية عصرية",
+  "location": "Makkah",
+  "area": "500 m²",
+  "description": "A 500 m² modern villa design exploring contemporary residential massing and façade composition. The project is documented through its architectural visual studies.",
+  "description_ar": "تصميم فيلا سكنية حديثة في مكة على أرض مساحتها 500 م²، يستكشف تشكيل الكتل السكنية المعاصرة ومعالجة الواجهات. ويوثق المشروع من خلال الدراسات والمناظير المعمارية.",
+  "gallery": [
+    {
+      "src": "projects/design-28/images/s149_01.webp",
+      "slide": 149,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 1.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 1."
+    },
+    {
+      "src": "projects/design-28/images/s149_02.webp",
+      "slide": 149,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 2.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    148,
+    149
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

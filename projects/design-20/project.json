@@ -1,0 +1,32 @@
+{
+  "id": "design-20",
+  "number": 20,
+  "category": "design",
+  "title": "Modern Residential Villa",
+  "title_ar": "فيلا سكنية عصرية",
+  "location": "Jeddah",
+  "area": "400 m²",
+  "description": "A 400 m² modern villa concept shaped around contemporary residential proportions and a simplified architectural expression. The visual studies focus on the building’s overall massing and the relationship between solid surfaces and openings.",
+  "description_ar": "تصور لفيلا سكنية حديثة في جدة على أرض مساحتها 400 م²، يعتمد تناسبات معمارية معاصرة وتعبيراً بصرياً مبسطاً. تركز الدراسات على تشكيل الكتلة والعلاقة بين الأسطح المصمتة والفتحات.",
+  "gallery": [
+    {
+      "src": "projects/design-20/images/s116_01.webp",
+      "slide": 116,
+      "caption_en": "Exterior rendering of the modern villa, showing the relationship between solid volumes and openings. View 1.",
+      "caption_ar": "منظور خارجي للفيلا الحديثة يوضح العلاقة بين الكتل المصمتة والفتحات. — الصورة 1."
+    },
+    {
+      "src": "projects/design-20/images/s116_02.webp",
+      "slide": 116,
+      "caption_en": "Exterior rendering of the modern villa, showing the relationship between solid volumes and openings. View 2.",
+      "caption_ar": "منظور خارجي للفيلا الحديثة يوضح العلاقة بين الكتل المصمتة والفتحات. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    115,
+    116
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

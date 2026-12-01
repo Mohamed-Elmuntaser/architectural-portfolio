@@ -1,0 +1,32 @@
+{
+  "id": "design-16",
+  "number": 16,
+  "category": "design",
+  "title": "Classic Residential Villa",
+  "title_ar": "فيلا سكنية بطراز كلاسيكي",
+  "location": "Jeddah",
+  "area": "600 m²",
+  "description": "A 600 m² residential villa developed in a classical architectural style. The design explores balanced proportions and a more formal façade composition, translating the requested classical character into a residential scale. The project is presented through its architectural visual studies.",
+  "description_ar": "فيلا سكنية في جدة بمساحة أرض تبلغ 600 م²، صُممت بطابع كلاسيكي يركز على التناسبات المتوازنة والتكوين الرسمي للواجهة. يعالج المشروع مفردات الطراز الكلاسيكي ضمن مقياس سكني، وتعرض اللوحات التصور المعماري واللغة البصرية المقترحة.",
+  "gallery": [
+    {
+      "src": "projects/design-16/images/s108_01.webp",
+      "slide": 108,
+      "caption_en": "Exterior rendering of the classical villa, highlighting its balanced façade and residential scale. View 1.",
+      "caption_ar": "منظور خارجي للفيلا الكلاسيكية يبرز توازن الواجهة والمقياس السكني. — الصورة 1."
+    },
+    {
+      "src": "projects/design-16/images/s108_02.webp",
+      "slide": 108,
+      "caption_en": "Exterior rendering of the classical villa, highlighting its balanced façade and residential scale. View 2.",
+      "caption_ar": "منظور خارجي للفيلا الكلاسيكية يبرز توازن الواجهة والمقياس السكني. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    107,
+    108
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

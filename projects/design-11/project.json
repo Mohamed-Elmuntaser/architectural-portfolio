@@ -1,0 +1,44 @@
+{
+  "id": "design-11",
+  "number": 11,
+  "category": "design",
+  "title": "Exchange Centre",
+  "title_ar": "مركز خدمات صرافة",
+  "location": "Jeddah",
+  "area": "600 m²",
+  "description": "A 600 m² financial-services facility planned around a main currency-exchange area, administrative offices and a dedicated ATM zone. The spatial arrangement distinguishes customer-facing services from staff and administrative functions, supporting clear circulation, convenient access and an appropriate sense of security. Its contemporary architectural language communicates clarity and professionalism.",
+  "description_ar": "مرفق للخدمات المالية بمساحة 600 م² في جدة، يضم منطقة رئيسية لخدمات الصرافة ومكاتب إدارية ومنطقة مخصصة لأجهزة الصراف الآلي. يفصل التنظيم الداخلي بين مناطق خدمة العملاء والوظائف الإدارية، بما يدعم وضوح الحركة وسهولة الوصول ومتطلبات الأمان. وتعكس اللغة المعمارية المعاصرة طابعاً مهنياً واضحاً.",
+  "gallery": [
+    {
+      "src": "projects/design-11/images/s078_01.webp",
+      "slide": 78,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-11/images/s079_01.webp",
+      "slide": 79,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-11/images/s080_01.webp",
+      "slide": 80,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-11/images/s081_01.webp",
+      "slide": 81,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    76,
+    81
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 4
+}

@@ -1,0 +1,32 @@
+{
+  "id": "design-29",
+  "number": 29,
+  "category": "design",
+  "title": "Modern Residential Villa",
+  "title_ar": "فيلا سكنية عصرية",
+  "location": "Jeddah",
+  "area": "400 m²",
+  "description": "A 400 m² modern villa study developed with a contemporary architectural character. The presentation focuses on the exterior composition and the relationship between the principal volumes and openings.",
+  "description_ar": "دراسة فيلا سكنية حديثة في جدة على أرض مساحتها 400 م²، بطابع معماري معاصر. يركز العرض على التكوين الخارجي والعلاقة بين الكتل الرئيسية والفتحات.",
+  "gallery": [
+    {
+      "src": "projects/design-29/images/s151_01.webp",
+      "slide": 151,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 1.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 1."
+    },
+    {
+      "src": "projects/design-29/images/s151_02.webp",
+      "slide": 151,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 2.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    150,
+    151
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

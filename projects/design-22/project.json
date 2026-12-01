@@ -1,0 +1,32 @@
+{
+  "id": "design-22",
+  "number": 22,
+  "category": "design",
+  "title": "Modern Residential Villa",
+  "title_ar": "فيلا سكنية عصرية",
+  "location": "Makkah",
+  "area": "600 m²",
+  "description": "A 600 m² modern villa study that explores a contemporary residential form through clean lines and balanced massing. The project is presented through architectural visualizations that communicate its exterior character.",
+  "description_ar": "دراسة تصميم فيلا سكنية حديثة في مكة على أرض مساحتها 600 م²، تستكشف التكوين السكني المعاصر من خلال الخطوط الواضحة وتوازن الكتل. وتعرض المناظير المعمارية الشخصية الخارجية المقترحة للمبنى.",
+  "gallery": [
+    {
+      "src": "projects/design-22/images/s120_01.webp",
+      "slide": 120,
+      "caption_en": "Exterior rendering of the modern villa, showing its contemporary residential form. View 1.",
+      "caption_ar": "منظور خارجي للفيلا الحديثة يوضح التكوين السكني المعاصر. — الصورة 1."
+    },
+    {
+      "src": "projects/design-22/images/s120_02.webp",
+      "slide": 120,
+      "caption_en": "Exterior rendering of the modern villa, showing its contemporary residential form. View 2.",
+      "caption_ar": "منظور خارجي للفيلا الحديثة يوضح التكوين السكني المعاصر. — الصورة 2."
+    }
+  ],
+  "source_slides": [
+    119,
+    120
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 2
+}

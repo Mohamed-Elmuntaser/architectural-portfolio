@@ -1,0 +1,62 @@
+{
+  "id": "design-26",
+  "number": 26,
+  "category": "design",
+  "title": "Modern Residential Villa",
+  "title_ar": "فيلا سكنية عصرية",
+  "location": "Makkah",
+  "area": "600 m²",
+  "description": "A 600 m² modern villa design developed around a contemporary residential expression. The project’s visual material communicates the main architectural massing and the intended character of the exterior.",
+  "description_ar": "تصميم فيلا سكنية حديثة في مكة على أرض مساحتها 600 م²، يعتمد تعبيراً معمارياً معاصراً. وتوضح المادة البصرية التكوين الرئيسي للكتلة والطابع المقترح للواجهات الخارجية.",
+  "gallery": [
+    {
+      "src": "projects/design-26/images/s140_01.webp",
+      "slide": 140,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 1.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 1."
+    },
+    {
+      "src": "projects/design-26/images/s140_02.webp",
+      "slide": 140,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 2.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 2."
+    },
+    {
+      "src": "projects/design-26/images/s141_01.webp",
+      "slide": 141,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-26/images/s142_01.webp",
+      "slide": 142,
+      "caption_en": "First-floor plan showing the spatial arrangement and access.",
+      "caption_ar": "مخطط الدور الأول موضحاً توزيع الفراغات ومداخل الوصول."
+    },
+    {
+      "src": "projects/design-26/images/s143_01.webp",
+      "slide": 143,
+      "caption_en": "Upper-annex plan showing the upper-level accommodation and its relationship to the roof.",
+      "caption_ar": "مخطط الملحق العلوي موضحاً توزيع فراغاته وعلاقته بالسطح."
+    },
+    {
+      "src": "projects/design-26/images/s144_01.webp",
+      "slide": 144,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-26/images/s145_01.webp",
+      "slide": 145,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    139,
+    145
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 7
+}

@@ -1,0 +1,90 @@
+{
+  "id": "execution-01",
+  "number": "E1",
+  "category": "execution",
+  "title": "Mathaba Hotel – Architectural Execution",
+  "title_ar": "فندق الميثاق – الأعمال المعمارية والتنفيذية",
+  "location": "Makkah, Saudi Arabia",
+  "description": "Architectural execution and finishing works associated with a 17-floor hotel in Makkah. The building programme includes parking, reception, restaurant and prayer facilities, administrative and service areas, and twelve residential floors. The portfolio documents the room distribution across the ground residential level, typical floors and setback floors, including accessible rooms and suites.",
+  "description_ar": "أعمال التنفيذ والتشطيبات المعمارية المرتبطة بفندق مكوّن من 17 دوراً في مكة المكرمة. يشمل برنامج المبنى مواقف السيارات والاستقبال والمطعم ومصلى ومكاتب إدارية وخدمات، إضافة إلى اثني عشر دوراً سكنياً. ويوثق ملف الأعمال توزيع الغرف في الدور السكني الأرضي والأدوار المتكررة وأدوار الارتداد، بما في ذلك الغرف المهيأة لذوي الإعاقة والأجنحة.",
+  "gallery": [
+    {
+      "src": "projects/execution-01/images/s258_01.webp",
+      "slide": 258,
+      "caption_en": "Hotel project overview and building-program documentation.",
+      "caption_ar": "عرض تعريفي بالفندق وتوثيق لبرنامجه الوظيفي."
+    },
+    {
+      "src": "projects/execution-01/images/s258_02.webp",
+      "slide": 258,
+      "caption_en": "Hotel project overview and building-program documentation.",
+      "caption_ar": "عرض تعريفي بالفندق وتوثيق لبرنامجه الوظيفي."
+    },
+    {
+      "src": "projects/execution-01/images/s258_03.webp",
+      "slide": 258,
+      "caption_en": "Hotel project overview and building-program documentation.",
+      "caption_ar": "عرض تعريفي بالفندق وتوثيق لبرنامجه الوظيفي."
+    },
+    {
+      "src": "projects/execution-01/images/s259_01.webp",
+      "slide": 259,
+      "caption_en": "Photographic documentation of hotel corridors and interior finishing.",
+      "caption_ar": "توثيق فوتوغرافي لممرات الفندق وأعمال التشطيبات الداخلية."
+    },
+    {
+      "src": "projects/execution-01/images/s259_02.webp",
+      "slide": 259,
+      "caption_en": "Photographic documentation of hotel corridors and interior finishing.",
+      "caption_ar": "توثيق فوتوغرافي لممرات الفندق وأعمال التشطيبات الداخلية."
+    },
+    {
+      "src": "projects/execution-01/images/s259_03.webp",
+      "slide": 259,
+      "caption_en": "Photographic documentation of hotel corridors and interior finishing.",
+      "caption_ar": "توثيق فوتوغرافي لممرات الفندق وأعمال التشطيبات الداخلية."
+    },
+    {
+      "src": "projects/execution-01/images/s260_01.webp",
+      "slide": 260,
+      "caption_en": "Interior views documenting room finishes, openings and architectural details.",
+      "caption_ar": "مناظير داخلية توثق تشطيبات الغرف والفتحات والتفاصيل المعمارية."
+    },
+    {
+      "src": "projects/execution-01/images/s260_02.webp",
+      "slide": 260,
+      "caption_en": "Interior views documenting room finishes, openings and architectural details.",
+      "caption_ar": "مناظير داخلية توثق تشطيبات الغرف والفتحات والتفاصيل المعمارية."
+    },
+    {
+      "src": "projects/execution-01/images/s260_03.webp",
+      "slide": 260,
+      "caption_en": "Interior views documenting room finishes, openings and architectural details.",
+      "caption_ar": "مناظير داخلية توثق تشطيبات الغرف والفتحات والتفاصيل المعمارية."
+    },
+    {
+      "src": "projects/execution-01/images/s261_01.webp",
+      "slide": 261,
+      "caption_en": "Architectural detail and technical drawing montage associated with the hotel works.",
+      "caption_ar": "لوحة مجمعة للتفاصيل المعمارية والرسومات الفنية المرتبطة بأعمال الفندق."
+    },
+    {
+      "src": "projects/execution-01/images/s262_01.webp",
+      "slide": 262,
+      "caption_en": "Site photographs documenting structural and finishing work in progress.",
+      "caption_ar": "صور ميدانية توثق الأعمال الإنشائية والتشطيبات أثناء التنفيذ."
+    },
+    {
+      "src": "projects/execution-01/images/s262_02.webp",
+      "slide": 262,
+      "caption_en": "Site photographs documenting structural and finishing work in progress.",
+      "caption_ar": "صور ميدانية توثق الأعمال الإنشائية والتشطيبات أثناء التنفيذ."
+    }
+  ],
+  "source_slides": [
+    257,
+    262
+  ],
+  "status": "Completed work documentation",
+  "gallery_count": 12
+}

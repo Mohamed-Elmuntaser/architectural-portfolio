@@ -1,0 +1,56 @@
+{
+  "id": "design-32",
+  "number": 32,
+  "category": "design",
+  "title": "Residential Building – Al Safwa Plan",
+  "title_ar": "عمارة سكنية – مخطط الصفوة",
+  "location": "Makkah – Al Safwa Plan",
+  "area": "550 m² site · 1,249.46 m² built-up",
+  "description": "A residential building on a 550 m² plot, with a stated total built-up area of 1,249.46 m². The ground level is allocated to parking and services for eight cars, above which the plans show two residential floors and an upper annex. Each residential floor contains an independent apartment with men’s and women’s reception areas, a dining room, kitchen and three bedrooms. The façade combines a symmetrical composition, a central Islamic arch, geometric mashrabiya detailing, natural stone tones and architectural lighting.",
+  "description_ar": "عمارة سكنية في مخطط الصفوة بمكة، على أرض مساحتها 550 م² وإجمالي مسطحات بناء معلن يبلغ 1,249.46 م². خُصص الدور الأرضي للمواقف والخدمات ويتسع لثماني سيارات، تعلوه أدوار سكنية وملحق علوي. يضم كل دور سكني شقة مستقلة تشمل مجالس للرجال والنساء وصالة طعام ومطبخاً وثلاث غرف نوم. وتعتمد الواجهة تكويناً متناظراً تتوسطه كتلة بقوس إسلامي ومشربية هندسية، مع الحجر الطبيعي والألوان الترابية والإضاءة المعمارية.",
+  "gallery": [
+    {
+      "src": "projects/design-32/images/s158_01.webp",
+      "slide": 158,
+      "caption_en": "Parking and service-level plan showing vehicle access and support spaces.",
+      "caption_ar": "مخطط دور المواقف والخدمات موضحاً مداخل المركبات والفراغات المساندة."
+    },
+    {
+      "src": "projects/design-32/images/s159_01.webp",
+      "slide": 159,
+      "caption_en": "Architectural floor plan showing the functional layout and spatial relationships.",
+      "caption_ar": "مخطط معماري يوضح التوزيع الوظيفي والعلاقات بين الفراغات."
+    },
+    {
+      "src": "projects/design-32/images/s160_01.webp",
+      "slide": 160,
+      "caption_en": "Upper-annex plan showing the upper-level accommodation and its relationship to the roof.",
+      "caption_ar": "مخطط الملحق العلوي موضحاً توزيع فراغاته وعلاقته بالسطح."
+    },
+    {
+      "src": "projects/design-32/images/s161_01.webp",
+      "slide": 161,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-32/images/s162_01.webp",
+      "slide": 162,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    },
+    {
+      "src": "projects/design-32/images/s163_01.webp",
+      "slide": 163,
+      "caption_en": "Three-dimensional architectural view illustrating the project’s form and visual character.",
+      "caption_ar": "منظور معماري ثلاثي الأبعاد يوضح التكوين والشخصية البصرية للمشروع."
+    }
+  ],
+  "source_slides": [
+    156,
+    163
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 6
+}

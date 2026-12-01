@@ -1,0 +1,50 @@
+{
+  "id": "design-06",
+  "number": 6,
+  "category": "design",
+  "title": "Commercial Building",
+  "title_ar": "مبنى تجاري",
+  "location": "Makkah",
+  "area": "624 m²",
+  "description": "A 624 m² commercial project organized as a ground floor with a mezzanine level. Four retail units are arranged within a coherent building envelope, with the mezzanine spaces supporting the commercial units. The façade takes cues from Makkah’s architectural identity, translating local character into a contemporary and practical retail frontage.",
+  "description_ar": "مشروع تجاري بمساحة 624 م²، يتكون من دور أرضي ومستوى ميزانين، ويضم أربع وحدات تجارية ضمن كتلة معمارية مترابطة. يخدم مستوى الميزانين الوحدات التجارية ويعزز الاستفادة من المساحة، فيما تستلهم الواجهة عناصرها من الهوية المعمارية لمكة وتعيد تقديمها بصياغة معاصرة وعملية.",
+  "gallery": [
+    {
+      "src": "projects/design-06/images/s046_01.webp",
+      "slide": 46,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-06/images/s047_01.webp",
+      "slide": 47,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-06/images/s048_01.webp",
+      "slide": 48,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-06/images/s049_01.webp",
+      "slide": 49,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    },
+    {
+      "src": "projects/design-06/images/s050_01.webp",
+      "slide": 50,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي."
+    }
+  ],
+  "source_slides": [
+    44,
+    50
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 5
+}

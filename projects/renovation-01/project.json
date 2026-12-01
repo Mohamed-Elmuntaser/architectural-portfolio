@@ -1,0 +1,42 @@
+{
+  "id": "renovation-01",
+  "number": "R1",
+  "category": "renovation",
+  "title": "Residential Building Façade Renovation",
+  "title_ar": "ترميم وتجديد واجهة مبنى سكني",
+  "location": "Makkah, Saudi Arabia",
+  "description": "A façade renovation study for an existing residential building in Makkah. The documented frontage measures 18.00 m in width and 7.20 m in clear height, giving a stated surface area of 129.60 m². The proposal focuses on refreshing the building’s street-facing appearance through a contemporary façade treatment while retaining the project’s existing building context.",
+  "description_ar": "دراسة ترميم وتجديد واجهة مبنى سكني قائم في مكة المكرمة. يبلغ عرض الواجهة الموثق 18.00 م وارتفاعها الصافي 7.20 م، بمساحة إجمالية معلنة قدرها 129.60 م². يركز المقترح على تطوير المظهر الخارجي للمبنى ومعالجة الواجهة بطابع معاصر مع الحفاظ على سياق المبنى القائم.",
+  "gallery": [
+    {
+      "src": "projects/renovation-01/images/s253_01.webp",
+      "slide": 253,
+      "caption_en": "Existing-building façade documentation supporting the renovation and improvement proposal.",
+      "caption_ar": "صورة توثيقية لواجهة المبنى القائم ضمن أعمال الترميم والتطوير."
+    },
+    {
+      "src": "projects/renovation-01/images/s253_02.webp",
+      "slide": 253,
+      "caption_en": "Existing-building façade documentation supporting the renovation and improvement proposal.",
+      "caption_ar": "صورة توثيقية لواجهة المبنى القائم ضمن أعمال الترميم والتطوير."
+    },
+    {
+      "src": "projects/renovation-01/images/s254_01.webp",
+      "slide": 254,
+      "caption_en": "Existing-building façade documentation supporting the renovation and improvement proposal.",
+      "caption_ar": "صورة توثيقية لواجهة المبنى القائم ضمن أعمال الترميم والتطوير."
+    },
+    {
+      "src": "projects/renovation-01/images/s254_02.webp",
+      "slide": 254,
+      "caption_en": "Existing-building façade documentation supporting the renovation and improvement proposal.",
+      "caption_ar": "صورة توثيقية لواجهة المبنى القائم ضمن أعمال الترميم والتطوير."
+    }
+  ],
+  "source_slides": [
+    253,
+    254
+  ],
+  "status": "Existing building documentation",
+  "gallery_count": 4
+}

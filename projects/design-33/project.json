@@ -1,0 +1,56 @@
+{
+  "id": "design-33",
+  "number": 33,
+  "category": "design",
+  "title": "Residential Building – Al Safwa Plan",
+  "title_ar": "عمارة سكنية – مخطط الصفوة",
+  "location": "Makkah – Al Safwa Plan",
+  "area": "405 m² site · 1,202.62 m² built-up",
+  "description": "A residential apartment building in Al Safwa Plan, Makkah, on a 405 m² plot with a stated total built-up area of 1,202.62 m². The scheme comprises a service and parking level accommodating five cars, three residential floors and an upper annex. The plans organize independent apartments around clear circulation, while the façade combines contemporary massing with a restrained architectural expression suited to the surrounding residential context.",
+  "description_ar": "عمارة شقق سكنية في مخطط الصفوة بمكة المكرمة، على أرض مساحتها 405 م² وإجمالي مسطحات بناء معلن يبلغ 1,202.62 م². يتكون المشروع من دور للمواقف والخدمات يتسع لخمس سيارات، وثلاثة أدوار سكنية وملحق علوي. تنظم المخططات الشقق المستقلة ضمن حركة واضحة، بينما تجمع الواجهة بين الكتل المعاصرة والمعالجة المعمارية المتزنة بما يتناسب مع السياق السكني المحيط.",
+  "gallery": [
+    {
+      "src": "projects/design-33/images/s165_01.webp",
+      "slide": 165,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 1.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 1."
+    },
+    {
+      "src": "projects/design-33/images/s165_02.webp",
+      "slide": 165,
+      "caption_en": "Architectural presentation image showing the project’s exterior form and design character. View 2.",
+      "caption_ar": "صورة من العرض المعماري توضح التكوين الخارجي للمشروع وطابعه التصميمي. — الصورة 2."
+    },
+    {
+      "src": "projects/design-33/images/s167_01.webp",
+      "slide": 167,
+      "caption_en": "Parking and service-level plan showing vehicle access and support spaces.",
+      "caption_ar": "مخطط دور المواقف والخدمات موضحاً مداخل المركبات والفراغات المساندة."
+    },
+    {
+      "src": "projects/design-33/images/s168_01.webp",
+      "slide": 168,
+      "caption_en": "Ground-floor plan showing the arrangement of spaces and circulation.",
+      "caption_ar": "مخطط الدور الأرضي موضحاً توزيع الفراغات ومسارات الحركة."
+    },
+    {
+      "src": "projects/design-33/images/s169_01.webp",
+      "slide": 169,
+      "caption_en": "Architectural floor plan showing the functional layout and spatial relationships.",
+      "caption_ar": "مخطط معماري يوضح التوزيع الوظيفي والعلاقات بين الفراغات."
+    },
+    {
+      "src": "projects/design-33/images/s170_01.webp",
+      "slide": 170,
+      "caption_en": "Upper-annex plan showing the upper-level accommodation and its relationship to the roof.",
+      "caption_ar": "مخطط الملحق العلوي موضحاً توزيع فراغاته وعلاقته بالسطح."
+    }
+  ],
+  "source_slides": [
+    164,
+    172
+  ],
+  "status": "Design portfolio",
+  "notes": "",
+  "gallery_count": 6
+}
